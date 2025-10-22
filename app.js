@@ -57,16 +57,26 @@ const updateCustomer = async() => {
     let newName = prompt(`What is the customer's name: (leave blank to skip)`);
     let newAgeInput = prompt(`What is the customer's age: (leave blank to skip)`);
     let updates = {};
-}
 
-if (newName) {
+    if (newName) {
     updates.name = newName;
-}
+    }
 
-if (newAgeInput) {
+    if (newAgeInput) {
     let newAge = parseInt(newAgeInput, 10)
     console.log(customers)
+    }
+
 }
+
+// if (newName) {
+//     updates.name = newName;
+// }
+
+// if (newAgeInput) {
+//     let newAge = parseInt(newAgeInput, 10)
+//     console.log(customers)
+// }
 
 //Option 4: Deleting a customer
 
